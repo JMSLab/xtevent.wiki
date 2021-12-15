@@ -4,3 +4,4 @@
 * Interactive fixed effects
 ### Requested enhancements
 * Switch default precision for parenthetical reference value to four significant digits (rather than two decimal places)
+* Allow simultaneously plotting multiple types of confidence intervals (e.g. different levels of clustering)
