@@ -1,5 +1,4 @@
 ### Requested features
-* [Sun and Abraham](https://doi.org/10.1016/j.jeconom.2020.09.006)
 * [Rambachan and Roth](https://jonathandroth.github.io/papers/an-honest-approach-to-parallel-trends)
 * Interactive fixed effects
 ### Requested enhancements
